@@ -139,7 +139,7 @@ class _MainScreenState extends State<MainScreen> {
             AnimatedSize(
               duration: const Duration(milliseconds: 350),
               curve: Curves.easeOutCubic,
-              axis: Axis.horizontal,
+            
               child: isSelected
                   ? Padding(
                       padding: const EdgeInsets.only(right: 8.0, left: 4.0),
